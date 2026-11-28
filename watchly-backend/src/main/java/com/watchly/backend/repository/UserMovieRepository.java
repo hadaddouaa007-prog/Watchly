@@ -9,4 +9,5 @@ public interface UserMovieRepository extends MongoRepository<UserMovie, String> 
     List<UserMovie> findByUserId(String userId);
     List<UserMovie> findByUserIdAndStatus(String userId, String status);
     Optional<UserMovie> findByIdAndUserId(String id, String userId);
+    boolean existsByUserIdAndTmdbIdAndMediaType(String userId, Long tmdbId, String mediaType);
 }
