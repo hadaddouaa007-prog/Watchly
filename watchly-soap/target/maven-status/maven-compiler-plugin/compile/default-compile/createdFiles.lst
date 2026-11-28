@@ -1,1 +1,3 @@
-com\watchly\soap\App.class
+com\watchly\soap\RepartitionStatut.class
+com\watchly\soap\StatistiquesFilms.class
+com\watchly\soap\SoapServer.class
