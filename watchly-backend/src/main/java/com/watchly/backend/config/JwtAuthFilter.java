@@ -15,13 +15,10 @@ import java.util.List;
 
 @Component
 public class JwtAuthFilter extends OncePerRequestFilter {
-
     private final JwtService jwtService;
-
     public JwtAuthFilter(JwtService jwtService) {
         this.jwtService = jwtService;
     }
-
     @Override
     protected void doFilterInternal(HttpServletRequest request,
                                     HttpServletResponse response,

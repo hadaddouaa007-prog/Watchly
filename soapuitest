@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">
+   <S:Body>
+      <ns2:repartitionParStatutResponse xmlns:ns2="http://watchly.com/soap">
+         <repartition>
+            <avoir>0</avoir>
+            <encours>1</encours>
+            <vu>2</vu>
+         </repartition>
+      </ns2:repartitionParStatutResponse>
+   </S:Body>
+</S:Envelope>

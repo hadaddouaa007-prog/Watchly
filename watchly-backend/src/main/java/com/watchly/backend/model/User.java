@@ -14,6 +14,6 @@ public class User {
     @Indexed(unique = true)
     private String email;
     private String username;
-    private String password; // toujours le hash BCrypt, jamais le mot de passe en clair
+    private String password;
     private Instant createdAt;
 }

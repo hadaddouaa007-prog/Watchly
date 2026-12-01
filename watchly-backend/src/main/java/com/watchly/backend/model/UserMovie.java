@@ -12,11 +12,11 @@ public class UserMovie {
     private String id;
     private String userId;
     private Long tmdbId;
-    private String mediaType;   // "movie" ou "tv"
+    private String mediaType;
     private String title;
     private String posterPath;
-    private String status;      // "avoir", "encours" ou "vu" (comme dans le sujet SOA)
-    private Integer rating;     // 1 à 10, peut être null
+    private String status;
+    private Integer rating;
     private String review;
     private Instant addedAt;
 }
